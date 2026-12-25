@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://r3naz.github.io/ugo-tattoo-studio/sitemap.xml
